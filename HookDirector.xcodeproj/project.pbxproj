@@ -1,0 +1,384 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000010000000000000001 /* HookDirectorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000001 /* HookDirectorApp.swift */; };
+		B10000010000000000000002 /* HookDirectorShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000002 /* HookDirectorShortcuts.swift */; };
+		B10000010000000000000003 /* DirectorModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000003 /* DirectorModels.swift */; };
+		B10000010000000000000004 /* HookTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000004 /* HookTemplates.swift */; };
+		B10000010000000000000005 /* AppleIntelligenceCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000005 /* AppleIntelligenceCoach.swift */; };
+		B10000010000000000000006 /* CameraSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000006 /* CameraSessionManager.swift */; };
+		B10000010000000000000007 /* HookScoringEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000007 /* HookScoringEngine.swift */; };
+		B10000010000000000000008 /* SoundIntelligenceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000008 /* SoundIntelligenceEngine.swift */; };
+		B10000010000000000000009 /* SpeechCoachEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000009 /* SpeechCoachEngine.swift */; };
+		B10000010000000000000010 /* StudioDiagnosticsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000010 /* StudioDiagnosticsEngine.swift */; };
+		B10000010000000000000011 /* TakeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000011 /* TakeStore.swift */; };
+		B10000010000000000000012 /* VisionDirectorEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000012 /* VisionDirectorEngine.swift */; };
+		B10000010000000000000022 /* ViralExportEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000023 /* ViralExportEngine.swift */; };
+		B10000010000000000000023 /* ARKitFaceCoachEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000024 /* ARKitFaceCoachEngine.swift */; };
+		B10000010000000000000024 /* ARCameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000025 /* ARCameraPreviewView.swift */; };
+		B10000010000000000000025 /* AutoCutEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000026 /* AutoCutEngine.swift */; };
+		B10000010000000000000026 /* UGCPackReviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000027 /* UGCPackReviewSheet.swift */; };
+		B10000010000000000000013 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000013 /* CameraPreviewView.swift */; };
+		B10000010000000000000014 /* DirectorHUDOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000014 /* DirectorHUDOverlay.swift */; };
+		B10000010000000000000015 /* HookGuideSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000015 /* HookGuideSheet.swift */; };
+		B10000010000000000000016 /* MainCameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000016 /* MainCameraView.swift */; };
+		B10000010000000000000017 /* PreFlightSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000017 /* PreFlightSheet.swift */; };
+		B10000010000000000000018 /* TakeReviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000018 /* TakeReviewSheet.swift */; };
+		B10000010000000000000019 /* TakesLibrarySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000019 /* TakesLibrarySheet.swift */; };
+		B10000010000000000000020 /* TeleprompterBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000020 /* TeleprompterBar.swift */; };
+		B10000010000000000000021 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000021 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F10000010000000000000000 /* HookDirector.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HookDirector.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000010000000000000001 /* HookDirectorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HookDirectorApp.swift; sourceTree = "<group>"; };
+		F10000010000000000000002 /* HookDirectorShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HookDirectorShortcuts.swift; sourceTree = "<group>"; };
+		F10000010000000000000003 /* DirectorModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectorModels.swift; sourceTree = "<group>"; };
+		F10000010000000000000004 /* HookTemplates.swift */ = {isa = PBXBuildFile; lastKnownFileType = sourcecode.swift; path = HookTemplates.swift; sourceTree = "<group>"; };
+		F10000010000000000000005 /* AppleIntelligenceCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleIntelligenceCoach.swift; sourceTree = "<group>"; };
+		F10000010000000000000006 /* CameraSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSessionManager.swift; sourceTree = "<group>"; };
+		F10000010000000000000007 /* HookScoringEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HookScoringEngine.swift; sourceTree = "<group>"; };
+		F10000010000000000000008 /* SoundIntelligenceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundIntelligenceEngine.swift; sourceTree = "<group>"; };
+		F10000010000000000000009 /* SpeechCoachEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechCoachEngine.swift; sourceTree = "<group>"; };
+		F10000010000000000000010 /* StudioDiagnosticsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioDiagnosticsEngine.swift; sourceTree = "<group>"; };
+		F10000010000000000000011 /* TakeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakeStore.swift; sourceTree = "<group>"; };
+		F10000010000000000000012 /* VisionDirectorEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionDirectorEngine.swift; sourceTree = "<group>"; };
+		F10000010000000000000013 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		F10000010000000000000014 /* DirectorHUDOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectorHUDOverlay.swift; sourceTree = "<group>"; };
+		F10000010000000000000015 /* HookGuideSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HookGuideSheet.swift; sourceTree = "<group>"; };
+		F10000010000000000000016 /* MainCameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainCameraView.swift; sourceTree = "<group>"; };
+		F10000010000000000000017 /* PreFlightSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreFlightSheet.swift; sourceTree = "<group>"; };
+		F10000010000000000000018 /* TakeReviewSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakeReviewSheet.swift; sourceTree = "<group>"; };
+		F10000010000000000000019 /* TakesLibrarySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakesLibrarySheet.swift; sourceTree = "<group>"; };
+		F10000010000000000000020 /* TeleprompterBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeleprompterBar.swift; sourceTree = "<group>"; };
+		F10000010000000000000021 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F10000010000000000000022 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F10000010000000000000023 /* ViralExportEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViralExportEngine.swift; sourceTree = "<group>"; };
+		F10000010000000000000024 /* ARKitFaceCoachEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARKitFaceCoachEngine.swift; sourceTree = "<group>"; };
+		F10000010000000000000025 /* ARCameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARCameraPreviewView.swift; sourceTree = "<group>"; };
+		F10000010000000000000026 /* AutoCutEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoCutEngine.swift; sourceTree = "<group>"; };
+		F10000010000000000000027 /* UGCPackReviewSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UGCPackReviewSheet.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000010000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				G10000010000000000000001 /* HookDirector */,
+				G10000010000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000010000000000000001 /* HookDirector */ = {
+			isa = PBXGroup;
+			children = (
+				G10000010000000000000002 /* App */,
+				G10000010000000000000003 /* Models */,
+				G10000010000000000000004 /* Services */,
+				G10000010000000000000005 /* Views */,
+				G10000010000000000000006 /* Resources */,
+			);
+			path = HookDirector;
+			sourceTree = "<group>";
+		};
+		G10000010000000000000002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F10000010000000000000001 /* HookDirectorApp.swift */,
+				F10000010000000000000002 /* HookDirectorShortcuts.swift */,
+				F10000010000000000000022 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G10000010000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F10000010000000000000003 /* DirectorModels.swift */,
+				F10000010000000000000004 /* HookTemplates.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10000010000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F10000010000000000000005 /* AppleIntelligenceCoach.swift */,
+				F10000010000000000000006 /* CameraSessionManager.swift */,
+				F10000010000000000000007 /* HookScoringEngine.swift */,
+				F10000010000000000000008 /* SoundIntelligenceEngine.swift */,
+				F10000010000000000000009 /* SpeechCoachEngine.swift */,
+				F10000010000000000000010 /* StudioDiagnosticsEngine.swift */,
+				F10000010000000000000011 /* TakeStore.swift */,
+				F10000010000000000000012 /* VisionDirectorEngine.swift */,
+				F10000010000000000000023 /* ViralExportEngine.swift */,
+				F10000010000000000000024 /* ARKitFaceCoachEngine.swift */,
+				F10000010000000000000026 /* AutoCutEngine.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G10000010000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F10000010000000000000025 /* ARCameraPreviewView.swift */,
+				F10000010000000000000027 /* UGCPackReviewSheet.swift */,
+				F10000010000000000000013 /* CameraPreviewView.swift */,
+				F10000010000000000000014 /* DirectorHUDOverlay.swift */,
+				F10000010000000000000015 /* HookGuideSheet.swift */,
+				F10000010000000000000016 /* MainCameraView.swift */,
+				F10000010000000000000017 /* PreFlightSheet.swift */,
+				F10000010000000000000018 /* TakeReviewSheet.swift */,
+				F10000010000000000000019 /* TakesLibrarySheet.swift */,
+				F10000010000000000000020 /* TeleprompterBar.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G10000010000000000000006 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F10000010000000000000021 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		G10000010000000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F10000010000000000000000 /* HookDirector.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000010000000000000001 /* HookDirector */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C10000010000000000000002 /* Build configuration list for PBXNativeTarget "HookDirector" */;
+			buildPhases = (
+				S10000010000000000000001 /* Sources */,
+				A10000010000000000000001 /* Frameworks */,
+				R10000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HookDirector;
+			productName = HookDirector;
+			productReference = F10000010000000000000000 /* HookDirector.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P10000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					T10000010000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = C10000010000000000000001 /* Build configuration list for PBXProject "HookDirector" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G10000010000000000000000;
+			productRefGroup = G10000010000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000010000000000000001 /* HookDirector */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000010000000000000021 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000010000000000000001 /* HookDirectorApp.swift in Sources */,
+				B10000010000000000000002 /* HookDirectorShortcuts.swift in Sources */,
+				B10000010000000000000003 /* DirectorModels.swift in Sources */,
+				B10000010000000000000004 /* HookTemplates.swift in Sources */,
+				B10000010000000000000005 /* AppleIntelligenceCoach.swift in Sources */,
+				B10000010000000000000006 /* CameraSessionManager.swift in Sources */,
+				B10000010000000000000007 /* HookScoringEngine.swift in Sources */,
+				B10000010000000000000008 /* SoundIntelligenceEngine.swift in Sources */,
+				B10000010000000000000009 /* SpeechCoachEngine.swift in Sources */,
+				B10000010000000000000010 /* StudioDiagnosticsEngine.swift in Sources */,
+				B10000010000000000000011 /* TakeStore.swift in Sources */,
+				B10000010000000000000012 /* VisionDirectorEngine.swift in Sources */,
+				B10000010000000000000022 /* ViralExportEngine.swift in Sources */,
+				B10000010000000000000023 /* ARKitFaceCoachEngine.swift in Sources */,
+				B10000010000000000000024 /* ARCameraPreviewView.swift in Sources */,
+				B10000010000000000000025 /* AutoCutEngine.swift in Sources */,
+				B10000010000000000000026 /* UGCPackReviewSheet.swift in Sources */,
+				B10000010000000000000013 /* CameraPreviewView.swift in Sources */,
+				B10000010000000000000014 /* DirectorHUDOverlay.swift in Sources */,
+				B10000010000000000000015 /* HookGuideSheet.swift in Sources */,
+				B10000010000000000000016 /* MainCameraView.swift in Sources */,
+				B10000010000000000000017 /* PreFlightSheet.swift in Sources */,
+				B10000010000000000000018 /* TakeReviewSheet.swift in Sources */,
+				B10000010000000000000019 /* TakesLibrarySheet.swift in Sources */,
+				B10000010000000000000020 /* TeleprompterBar.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BC0000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HookDirector/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hookdirector.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC0000010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HookDirector/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hookdirector.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C10000010000000000000001 /* Build configuration list for PBXProject "HookDirector" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000010000000000000001 /* Debug */,
+				BC0000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C10000010000000000000002 /* Build configuration list for PBXNativeTarget "HookDirector" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000010000000000000003 /* Debug */,
+				BC0000010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P10000010000000000000001 /* Project object */;
+}

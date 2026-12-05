@@ -1,0 +1,53 @@
+name: Build HookDirector IPA
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select latest Xcode (prefers Xcode 26+ for Apple Intelligence FoundationModels)
+        run: |
+          LATEST_XCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1)
+          echo "Selected Xcode: $LATEST_XCODE"
+          sudo xcode-select -s "$LATEST_XCODE"
+          xcodebuild -version
+          xcodebuild -showsdks
+
+      - name: Build HookDirector.app (unsigned arm64 Release)
+        run: |
+          xcodebuild \
+            -project HookDirector.xcodeproj \
+            -scheme HookDirector \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package unsigned .ipa
+        run: |
+          APP_PATH="build/DerivedData/Build/Products/Release-iphoneos/HookDirector.app"
+          test -d "$APP_PATH"
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+          cd build
+          zip -qry HookDirector-unsigned.ipa Payload
+          ls -lh HookDirector-unsigned.ipa
+
+      - name: Upload HookDirector-unsigned.ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HookDirector-unsigned-ipa
+          path: build/HookDirector-unsigned.ipa
+          retention-days: 30
