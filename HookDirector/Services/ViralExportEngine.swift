@@ -94,20 +94,13 @@ final class ViralExportEngine {
         guard let exporter = AVAssetExportSession(asset: composition, presetName: AVAssetExportPresetHighestQuality) else {
             throw ExportError.exportFailed("Unable to create highest-quality exporter.")
         }
-        exporter.outputURL = outURL
-        exporter.outputFileType = .mp4
         exporter.shouldOptimizeForNetworkUse = true
         if let audioMix {
             exporter.audioMix = audioMix
         }
 
-        await exporter.export()
-
-        if exporter.status == .completed {
-            return outURL
-        } else {
-            throw ExportError.exportFailed(exporter.error?.localizedDescription ?? "Export failed.")
-        }
+        try await exporter.export(to: outURL, as: .mp4)
+        return outURL
     }
 
     func saveMP4ToPhotos(_ url: URL) async throws {

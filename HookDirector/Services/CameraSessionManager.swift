@@ -279,7 +279,7 @@ final class CameraSessionManager: NSObject, ObservableObject {
             mediaType: .video,
             position: position
         )
-        return discovery.devices.first ?? AVCaptureDevice.default(.builtInWideAngleCamera, for: position, position: position)
+        return discovery.devices.first ?? AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: position)
     }
 
     private func configurePortraitConnection(_ connection: AVCaptureConnection?, mirrorIfFront: Bool) {

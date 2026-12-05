@@ -241,14 +241,9 @@ final class AutoCutEngine {
                 ?? AVAssetExportSession(asset: composition, presetName: AVAssetExportPresetHighestQuality) else {
             throw NSError(domain: "HookDirector", code: 500, userInfo: [NSLocalizedDescriptionKey: "Unable to create 1080p exporter."])
         }
-        exporter.outputURL = url
-        exporter.outputFileType = .mp4
         exporter.shouldOptimizeForNetworkUse = true
         if let audioMix { exporter.audioMix = audioMix }
 
-        await exporter.export()
-        if exporter.status != .completed {
-            throw exporter.error ?? NSError(domain: "HookDirector", code: 500, userInfo: [NSLocalizedDescriptionKey: "1080p MP4 export failed."])
-        }
+        try await exporter.export(to: url, as: .mp4)
     }
 }

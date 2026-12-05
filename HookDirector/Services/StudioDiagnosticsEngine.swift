@@ -62,7 +62,7 @@ final class StudioDiagnosticsEngine: ObservableObject {
             try session.setCategory(
                 .playAndRecord,
                 mode: .videoRecording,
-                options: [.allowBluetooth, .allowBluetoothA2DP, .defaultToSpeaker]
+                options: [.allowBluetoothHFP, .allowBluetoothA2DP, .defaultToSpeaker]
             )
             // Focus built-in studio mic array directly on the speaker in portrait mode
             if let builtIn = session.availableInputs?.first(where: { $0.portType == .builtInMic }),
