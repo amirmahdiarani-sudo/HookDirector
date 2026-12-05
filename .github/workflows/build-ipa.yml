@@ -13,13 +13,30 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Select latest Xcode (prefers Xcode 26+ for Apple Intelligence FoundationModels)
+      - name: Select newest Xcode with iphoneos SDK
         run: |
-          LATEST_XCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1)
-          echo "Selected Xcode: $LATEST_XCODE"
-          sudo xcode-select -s "$LATEST_XCODE"
+          SELECTED=""
+          for app in $(ls -d /Applications/Xcode*.app 2>/dev/null | sort -Vr); do
+            if "$app/Contents/Developer/usr/bin/xcodebuild" -showsdks 2>/dev/null | grep -q "iphoneos"; then
+              SELECTED="$app"
+              break
+            fi
+          done
+          if [ -z "$SELECTED" ]; then
+            echo "No Xcode with iphoneos SDK found!"
+            exit 1
+          fi
+          echo "Selected Xcode: $SELECTED"
+          sudo xcode-select -s "$SELECTED"
           xcodebuild -version
           xcodebuild -showsdks
+
+      - name: Generate clean Xcode project with XcodeGen
+        run: |
+          if ! command -v xcodegen >/dev/null 2>&1; then
+            brew install xcodegen
+          fi
+          xcodegen generate --spec project.yml
 
       - name: Build HookDirector.app (unsigned arm64 Release)
         run: |

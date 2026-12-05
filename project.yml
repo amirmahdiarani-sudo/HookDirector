@@ -1,0 +1,28 @@
+name: HookDirector
+options:
+  bundleIdPrefix: com.hookdirector
+  deploymentTarget:
+    iOS: "18.0"
+  xcodeVersion: "16.0"
+
+targets:
+  HookDirector:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: HookDirector
+        excludes:
+          - "App/Info.plist"
+    settings:
+      base:
+        INFOPLIST_FILE: HookDirector/App/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.hookdirector.app
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        SUPPORTS_MACCATALYST: NO
